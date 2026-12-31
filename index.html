@@ -115,11 +115,8 @@
 
     loadQuestion();
   </script>
-<audio id="bgMusic" src="nhac.mp3" loop preload="auto"><audio>
-<button id="musicBtn" type="button" onclick="toggleMusic()"
-  style="position:fixed;right:16px;bottom:16px;z-index:999;padding:10px 14px;border-radius:999px;border:none;background:#111;color:#fff;font-size:14px;">
-  🎵 Bật nhạc
-</button>
+<audio id="bgMusic" src="nhac.mp3" loop preload="auto"></audio>
+<button id="musicBtn" type="button" onclick="toggleMusic()" style="position:fixed;right:16px;bottom:16px;z-index:999;padding:10px 14px;border-radius:999px;border:none;background:#111;color:#fff;font-size:14px;">🎵 Bật nhạc</button>
 <script>
   const bgMusic = document.getElementById('bgMusic');
   const musicBtn = document.getElementById('musicBtn');
